@@ -1,4 +1,4 @@
-# AI Engineering Dashboard & Portfolio 🚀
+# AI Engineering Dashboard & Portfolio 
 
 مرحباً بك في لوحة تحكم مشاريعي في مجال هندسة الذكاء الاصطناعي. هذا المستودع يمثل Portfolio متكامل يعرض نماذج ذكاء اصطناعي وتطبيقات برمجية تعتمد على البيانات.
 
